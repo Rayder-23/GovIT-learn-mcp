@@ -15,7 +15,7 @@ Checked on 30 November 2026, on Windows 11.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Not yet: commit, tag and push still to do | Nothing |
+| 1. Git and GitHub | Yes | Nothing |
 | 2. The terminal | Yes, on the second try | Nothing |
 | 3. Reading TypeScript | Yes, on the second try (see below) | Nothing |
 | 4. HTTP, JSON and APIs | Yes | Nothing |
