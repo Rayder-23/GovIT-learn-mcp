@@ -32,4 +32,4 @@ Checked on 30 November 2026, on Windows 11.
 
 I use Claude Code in VS Code instead of a Claude project or Claude Desktop. I still review, commit, tag and push myself in GitHub Desktop.
 
-For check 7, I used plan mode in a new conversation. The `build-mcp-server` skill answered "a remote MCP server over Streamable HTTP", and no commit was made. I have no permission rules, sandbox settings or hooks in my user or project Claude settings, so "never commit or push" is only an instruction, backed by my approving each command.
+For check 7, I used plan mode in a new conversation. The `build-mcp-server` skill answered "a remote MCP server over Streamable HTTP", and no commit was made. At the time of this check I had no permission rules, sandbox settings or hooks in my user or project Claude settings, so "never commit or push" was only an instruction, backed by my approving each command. Since then (updated 23 December 2026) I have added project rules in `.claude/settings.local.json` that deny `git commit` and `git push`.
