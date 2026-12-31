@@ -1,7 +1,7 @@
 # Lesson progress (a bookmark, not graded)
 
-- Step: 02, Designing Good Tools (`step-02-tool-design/`), not started.
-- Last finished: step 01, tagged `step-01-done`, including "Talk it through".
-- Next: open step 02 with the teacher and copy step 01 as "Copying a step" in AGENTS.md says (list the plan first).
-- Check again: what the MCP client is, compared with the host (before the step 4 defence).
+- Step: 03, Resources and Prompts (`step-03-resources-and-prompts/`), not started.
+- Last finished: step 02, including practice (11/15) and "Talk it through". Commit and tag `step-02-done`.
+- Next: open step 03 and start by copying step 02.
+- Check again: MCP client vs host (before step 4); descriptions steer the model, annotations inform the app, only server code enforces; what the user asks for vs what the tools can do (no tool edits a note).
 - Rules: no commit or push by the agent; ask before install, sign-in or deploy; report failed tests and their cause in the step's NOTES.md.
